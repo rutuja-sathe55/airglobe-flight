@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirGlobe - Flights</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .flights-card:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .flight-badge {
+      font-size: 0.9rem;
+      padding: 0.4em 0.6em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><i class="fa-solid fa-plane-departure mx-2"></i>AirGlobe</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link active" href="flights.html">Flights</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- FLIGHTS SECTION -->
+  <section class="p-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Available Flights</h2>
+      <div class="row g-4">
+
+        <!-- Flight Card Example -->
+        <div class="col-md-4">
+          <div class="card flights-card shadow-sm">
+            <img src="https://images.pexels.com/photos/34002439/pexels-photo-34002439.jpeg" class="card-img-top" alt="Mumbai to Delhi">
+            <div class="card-body">
+              <h5 class="card-title">Mumbai → Delhi</h5>
+              <p class="card-text">
+                Airline: Indigo<br>
+                Departure: 10:00 AM<br>
+                Duration: 2h 15m<br>
+                Price: <span class="badge bg-success flight-badge">Rs. 4500</span>
+              </p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#flight1Modal">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flight Card 2 -->
+        <div class="col-md-4">
+          <div class="card flights-card shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtcGWCcIEF9x-J3EsNFhPuPyml7A9zap555A&s" class="card-img-top" alt="Pune to Bengaluru">
+            <div class="card-body">
+              <h5 class="card-title">Pune → Bengaluru</h5>
+              <p class="card-text">
+                Airline: Air India<br>
+                Departure: 2:30 PM<br>
+                Duration: 1h 45m<br>
+                Price: <span class="badge bg-success flight-badge">Rs. 3200</span>
+              </p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#flight2Modal">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flight Card 3 -->
+        <div class="col-md-4">
+          <div class="card flights-card shadow-sm">
+            <img src="https://thehardcopy.co/wp-content/uploads/Vistara.jpg" class="card-img-top" alt="Delhi to Kolkata">
+            <div class="card-body">
+              <h5 class="card-title">Delhi → Kolkata</h5>
+              <p class="card-text">
+                Airline: Vistara<br>
+                Departure: 6:00 AM<br>
+                Duration: 2h 30m<br>
+                Price: <span class="badge bg-success flight-badge">Rs. 5000</span>
+              </p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#flight3Modal">View Details</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS -->
+  <!-- Flight 1 Modal -->
+  <div class="modal fade" id="flight1Modal" tabindex="-1" aria-labelledby="flight1ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="flight1ModalLabel">Mumbai → Delhi Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Airline:</strong> Indigo</p>
+          <p><strong>Departure:</strong> 10:00 AM</p>
+          <p><strong>Arrival:</strong> 12:15 PM</p>
+          <p><strong>Duration:</strong> 2h 15m</p>
+          <p><strong>Baggage:</strong> 15kg free</p>
+          <p><strong>Price:</strong> Rs. 4500</p>
+        </div>
+        <div class="modal-footer">
+          <a href="Booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flight 2 Modal -->
+  <div class="modal fade" id="flight2Modal" tabindex="-1" aria-labelledby="flight2ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="flight2ModalLabel">Pune → Bengaluru Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Airline:</strong> Air India</p>
+          <p><strong>Departure:</strong> 2:30 PM</p>
+          <p><strong>Arrival:</strong> 4:15 PM</p>
+          <p><strong>Duration:</strong> 1h 45m</p>
+          <p><strong>Baggage:</strong> 20kg free</p>
+          <p><strong>Price:</strong> Rs. 3200</p>
+        </div>
+        <div class="modal-footer">
+          <a href="Booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flight 3 Modal -->
+  <div class="modal fade" id="flight3Modal" tabindex="-1" aria-labelledby="flight3ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="flight3ModalLabel">Delhi → Kolkata Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Airline:</strong> Vistara</p>
+          <p><strong>Departure:</strong> 6:00 AM</p>
+          <p><strong>Arrival:</strong> 8:30 AM</p>
+          <p><strong>Duration:</strong> 2h 30m</p>
+          <p><strong>Baggage:</strong> 25kg free</p>
+          <p><strong>Price:</strong> Rs. 5000</p>
+        </div>
+        <div class="modal-footer">
+          <a href="Booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 AirGlobe. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

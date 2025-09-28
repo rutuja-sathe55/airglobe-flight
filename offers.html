@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirGlobe - Offers</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .offers-card {
+      overflow: hidden;
+      border-radius: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    .offers-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .offer-img {
+      height: 180px;
+      object-fit: cover;
+      width: 100%;
+    }
+    .ribbon {
+      position: absolute;
+      top: 10px;
+      left: -5px;
+      background: #ff5e5e;
+      color: #fff;
+      padding: 5px 10px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      transform: rotate(-15deg);
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><i class="fa-solid fa-plane-departure mx-2"></i>AirGlobe</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="flights.html">Flights</a></li>
+          <li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- OFFERS SECTION -->
+  <section id="offers" class="p-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Exclusive Offers</h2>
+      <div class="row g-4">
+
+        <!-- Offer 1 -->
+        <div class="col-md-4 position-relative">
+          <div class="ribbon">20% OFF</div>
+          <div class="card offers-card shadow-sm">
+            <img src="https://images.pexels.com/photos/46148/aircraft-jet-landing-cloud-46148.jpeg" class="offer-img" alt="Domestic Flight">
+            <div class="card-body text-center">
+              <h5 class="card-title">Domestic Flights</h5>
+              <p class="card-text">Book now and get flat 20% off on all domestic flights this month.</p>
+              <a href="Booking.html" class="btn btn-success">Grab Deal</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div class="col-md-4 position-relative">
+          <div class="ribbon" style="background:#ffb400;">Festival Special</div>
+          <div class="card offers-card shadow-sm">
+            <img src="https://images.pexels.com/photos/730778/pexels-photo-730778.jpeg" class="offer-img" alt="International Flight">
+            <div class="card-body text-center">
+              <h5 class="card-title">International Flights</h5>
+              <p class="card-text">Get ₹1000 cashback on international flights during festival season.</p>
+              <a href="Booking.html" class="btn btn-success">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offer 3 -->
+        <div class="col-md-4 position-relative">
+          <div class="ribbon" style="background:#28a745;">Student Discount</div>
+          <div class="card offers-card shadow-sm">
+            <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg" class="offer-img" alt="Student Flight">
+            <div class="card-body text-center">
+              <h5 class="card-title">Students</h5>
+              <p class="card-text">Upto 15% off on tickets for students with valid ID.</p>
+              <a href="Booking.html" class="btn btn-success">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 AirGlobe. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
